@@ -89,15 +89,8 @@ section>.wrap>h2+p{max-width:42rem;margin-top:16px;font-size:18px;line-height:29
 .mat .ledger>div{border-color:var(--mat-line)}
 .mat .ledger dd{color:var(--mat-text-2)}
 
-.get{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);overflow:hidden;border:1px solid var(--line-2);border-radius:20px}
-.offer{align-self:center;padding:56px 32px 56px 56px}
-.offer>img{margin-bottom:28px}
-.offer>p{max-width:26rem;margin:16px 0 32px;font-size:18px;line-height:29px;color:var(--mat-text-2)}
-.offer dl{display:flex;flex-wrap:wrap;gap:16px 32px;margin-top:40px;padding-top:24px;border-top:1px solid var(--mat-line)}
-.offer dt{font-size:14px;line-height:20px;color:var(--mat-text-3)}
-.offer dd{margin-top:4px;font-size:15px;line-height:24px;font-variant-numeric:tabular-nums}
-.get picture{align-self:stretch}
-.get picture img{width:100%;height:100%;object-fit:cover;object-position:right top}
+.store{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:48px;padding:28px;border:1px solid var(--line-2);border-radius:12px;background:var(--panel)}
+.store p{color:var(--text-2)}
 /* The ruler from the first sheet, drawn along the steps. */
 .install{margin-top:64px}
 .install ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:20px;padding-top:28px;list-style:none;counter-reset:step;background:repeating-linear-gradient(90deg,var(--line-3) 0 1px,transparent 1px 40px) 0 0/100% 12px no-repeat,repeating-linear-gradient(90deg,var(--line-3) 0 1px,transparent 1px 4px) 0 0/100% 6px no-repeat}
@@ -137,14 +130,6 @@ footer .small{grid-column:1/-1;color:var(--mat-text-3);font-size:14px}
 .page li{margin-top:8px;padding-left:4px}
 .page .date{font:400 13px/20px var(--mono);color:var(--text-3);margin-top:4px}
 
-@media (max-width:1240px){
-  .offer{padding:32px 24px 32px 36px}
-  .offer>img{width:56px;height:56px;margin-bottom:20px}
-}
-@media (max-width:1100px){
-  .get{grid-template-columns:minmax(0,1fr)}
-  .offer{align-self:start;padding:40px}
-}
 @media (max-width:1000px){
   .top nav{gap:20px}
   .hero{gap:32px}
@@ -167,18 +152,14 @@ footer .small{grid-column:1/-1;color:var(--mat-text-3);font-size:14px}
   .mode{padding-top:56px}
   .mode:first-of-type{padding-top:40px}
   .mode h3{font-size:22px;line-height:30px}
-  .mode .words,.pair,.steps,.get,.install ol,footer .wrap{grid-template-columns:minmax(0,1fr)}
+  .mode .words,.pair,.steps,.install ol,footer .wrap{grid-template-columns:minmax(0,1fr)}
   .mode .words{gap:8px;margin-bottom:20px}
   .pair{gap:56px}
   .steps{gap:32px}
   .ledger{margin-top:32px}
   .ledger>div{grid-template-columns:minmax(0,1fr);padding:16px 0}
-  .get{border-radius:16px}
-  .offer{padding:32px 24px}
-  .offer>img{width:64px;height:64px;margin-bottom:20px}
-  .offer>p{margin:12px 0 24px;font-size:17px;line-height:27px}
-  .offer .button{width:100%}
-  .offer dl{margin-top:32px;gap:16px}
+  .store{margin-top:32px;padding:20px}
+  .store .button{width:100%}
   .install{margin-top:48px}
   .install ol{gap:24px}
   .phone{display:block;margin-top:32px;padding-top:20px;border-top:1px solid var(--line);color:var(--text-2)}
